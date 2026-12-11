@@ -1,5 +1,52 @@
-:root{
+/* CUERPO */
+body {
     background-color: black;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    background-color: black;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 3px solid yellow;
+}
+
+header h1 {
     color: yellow;
+    font-size: 30px;
+}
+
+/* MENU NAVEGACION */
+nav {
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 17px;
+}
+
+nav a:hover {
+    color: yellow;
+}
+
+nav a:active {
+    color: white;
+}
+
+/* PRINCIPAL */
+
+main {
+    padding: 30px;
+}
+
+section {
+    margin-bottom: 50px;
+    text-align: center;
 }
 
