@@ -181,3 +181,178 @@ footer p {
     border: 3px solid yellow;
 }
 
+
+
+
+
+
+/* PAGINA DE MUSCULACION */
+
+.detalle-actividad {
+    background-color: black;
+    padding: 30px;
+    border-radius: 10px;
+}
+
+.detalle-actividad img {
+    width: 70%;
+    border: 2px solid yellow;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+/* LISTA DE BENEFICIOS */
+
+.beneficios ul {
+    display: inline-block;
+    text-align: left;
+    line-height: 2;
+    margin-top: 15px;
+}
+
+
+/* TABLA DE HORARIOS */
+
+table {
+    width: 80%;
+    margin: 20px auto;
+    border-collapse: collapse;
+}
+
+th, td {
+    border: 1px solid yellow;
+    padding: 15px;
+    text-align: center;
+}
+
+thead {
+    background-color: yellow;
+    color: black;
+}
+
+tbody tr:nth-child(even) {
+    background-color: rgb(67, 67, 67);
+}
+
+tbody tr:nth-child(odd) {
+    background-color: rgb(67, 67, 67);
+}
+
+tfoot {
+    background-color: #FFD500;
+    color: black;
+    font-weight: bold;
+}
+
+/* VIDEO */
+.video video {
+    max-width: 100%;
+    border: 2px solid #FFD500;
+    border-radius: 10px;
+}
+
+
+
+
+/* PAGINA DE SPINNING */
+
+.detalle-actividad img {
+    max-width: 70%;
+}
+
+
+
+
+/* PAGINA DE CONTACTO */
+
+.contacto {
+    background-color: black;
+    padding: 30px;
+    border-radius: 10px;
+    max-width: 700px;
+    margin: 30px auto;
+}
+
+
+/* FORMULARIO */
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding: 20px;
+    border: 2px solid yellow;
+    border-radius: 10px;
+}
+
+
+/* CAMPOS */
+
+input, select, textarea {
+    padding: 12px;
+    border: 2px solid rgb(67, 67, 67);
+    border-radius: 5px;
+    background-color: black;
+    color: white;
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+}
+
+
+/* CAMPOS VALIDOS */
+
+input:valid, textarea:valid, select:valid {
+    border-color: green;
+}
+
+
+/* CAMPOS NO VALIDOS */
+
+input:invalid, textarea:invalid, select:invalid {
+    border-color: red;
+}
+
+
+/* CASILLA DE CONDICIONES */
+
+.condiciones {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.condiciones input {
+    width: auto;
+}
+
+
+/* ESTADO GENERAL DEL FORMULARIO */
+
+form:valid {
+    border-color: green;
+}
+
+form:invalid {
+    border-color: red;
+}
+
+
+/* BOTON DE ENVIO */
+
+form button {
+    background-color: yellow;
+    color: black;
+    padding: 15px;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+form button:hover {
+    background-color: white;
+    transform: scale(1.00);
+}
+
+form button:active {
+    transform: scale(0.98);
+}

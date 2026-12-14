@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+    <header>
+        <h1>THUNDERGYM</h1>
+        <nav>
+            <section class="opciones">
+                <a href="index.html">Inicio</a>
+                <a href="gimnasio.html">Gimnasio</a>
+                <a href="musculacion.html">Clases</a>
+                <a href="spinning.html">+ Clases</a>
+                <a href="contacto.html">Contacto</a>
+            </section>
+        </nav>
+    </header>
+    <main>
+
+        <section class="contacto">
+
+            <h2>CONTACTA CON NOSOTROS</h2>
+
+            <p>
+                ¿Tienes alguna duda? ¿Quieres información sobre
+                nuestras actividades? Rellena el siguiente
+                formulario y estaremos encantados de ayudarte.
+            </p>
+
+            <!-- FORMULARIO -->
+            <form action="#" method="get">
+
+                <!-- NOMBRE -->
+                <label for="nombre">Nombre y apellidos:</label>
+
+                <input type="text" id="nombre" name="nombre" placeholder="Introduce tu nombre"
+                    pattern="[A-Za-zÁÉÍÓÚáéíóúÜüÑñ ]{3,50}" required>
+
+
+                <!-- EMAIL -->
+                <label for="email">Correo electrónico:</label>
+
+                <input type="email" id="email" name="email" placeholder="ejemplo@gmail.com" required>
+
+
+                <!-- TELEFONO -->
+                <label for="telefono">Teléfono:</label>
+
+                <input type="tel" id="telefono" name="telefono" placeholder="123456789" pattern="[0-9]{9}" required>
+
+
+                <!-- FECHA -->
+                <label for="fecha">Fecha de nacimiento:</label>
+
+                <input type="date" id="fecha" name="fecha" required>
+
+
+                <!-- MOTIVO -->
+                <label for="motivo">Motivo de contacto:</label>
+
+                <select id="motivo" name="motivo" required>
+
+                    <option value="">Selecciona una opción</option>
+                    <option value="informacion">Información general</option>
+                    <option value="actividades">Actividades y clases</option>
+                    <option value="precios">Precios y tarifas</option>
+                    <option value="otros">Otros motivos</option>
+
+                </select>
+
+
+                <!-- MENSAJE -->
+                <label for="mensaje">Mensaje:</label>
+
+                <textarea id="mensaje" name="mensaje" placeholder="Escribe tu mensaje..." required></textarea>
+
+
+                <!-- ACEPTAR CONDICIONES -->
+                <label class="condiciones">
+
+                    <input type="checkbox" required>
+
+                    Acepto el envío de mis datos.
+
+                </label>
+
+
+                <!-- BOTON -->
+                <button type="submit">ENVIAR MENSAJE</button>
+
+            </form>
+
+        </section>
+
+    </main>
+    <footer>
+        <p>THUNDERGYM © 2026 - Todos los derechos reservados</p>
+    </footer>
+</body>
+
+</html>
